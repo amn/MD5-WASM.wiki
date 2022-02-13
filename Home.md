@@ -13,7 +13,7 @@ Since the repository stores the *source code*, the actual loadable WASM module (
 * The module has been tested to build from the `MD5.wat` file using the `wat2wasm` (v. `1.0.26`) program offered by and distributed with the [WebAssembly Binary Toolkit](http://github.com/WebAssembly/wabt)
 * The [M4 preprocessor](http://www.gnu.org/software/m4/) (v. `1.4.18`) was used for source code in the M4 format, like the `MD5.wat.m4` -- these files are expected to be pre-processed; the `MD5.wat.m4`, when pre-processed, generates an `MD5.wat` file intended to build `MD5.wasm`
 
-# Building using GNU make
+## Building using GNU make
 
 In light of the above, assuming you have WABT and M4 installed, the following *makefile* can be used with GNU's [`make`](http://www.gnu.org/software/make) (and *probably* other `make` implementations), to build the module in one step (`make MD5.wasm` or just `make` with the directory containing the "makefile" file below):
 
